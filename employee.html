@@ -5,8 +5,80 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Employee Data</title>
 
+    <link rel="stylesheet" href="bootstrap/css/bootstrap.min.css">
+
+    <script src="bootstrap/js/bootstrap.min.js"></script>
+
 </head>
 <body>
+
+    <h1 class="text-center">Employee Data</h1>
+    <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Est sapiente rem saepe veniam quam tempore odit atque repellat doloremque. Nihil tempora dolorum nostrum perferendis quaerat temporibus error sed. Omnis, maiores.
+    Sapiente quo dolor vel a consequatur fugiat illum, voluptatum tempore qui similique eligendi quis nihil voluptatibus dicta tempora, culpa quos nisi? Illo quisquam eos, totam voluptatem quod in veniam maiores!</p>
+
+    <table class="table table-hover">
+        <tr>
+            <th>No</th>
+            <th>Full Name</th>
+            <th>Positon</th>
+            <th>Salary</th>
+        </tr>
+        <tr>
+            <td>1</td>
+            <td>Bill Gates</td>
+            <td>Founder Microsoft</td>
+            <td>1000$</td>
+        </tr>
+        <tr class="table-danger">
+            <td>2</td>
+            <td>Steve Jobs</td>
+            <td>Founder Apple</td>
+            <td>1200$</td>
+        </tr>
+
+        <tr>
+            <td>3</td>
+            <td>Larry Page</td>
+            <td>Founder Google</td>
+            <td>1100$</td>
+        </tr>
+
+        <tr>
+            <td>4</td>
+            <td>Mark Zuckerberg</td>
+            <td>Founder Facebook</td>
+            <td>1300$</td>
+
+    </table>
+
+    <!--boostrap form-->
+
+    <h1 class="mt-5 text-center text-success">Apply for a leave</h1>
+    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Voluptates dolore natus eum nisi obcaecati rerum nemo ratione, quos excepturi laudantium eveniet voluptatibus necessitatibus. Facere, ex. Corrupti quos ut reprehenderit labore.
+    Corrupti maxime et inventore ipsum temporibus architecto reprehenderit soluta cumque consectetur! Illo soluta voluptates, magnam quibusdam modi magni perspiciatis voluptas iure quae similique? Dolorem quibusdam temporibus, accusamus tenetur quisquam cupiditate!</p>
+
+    <form action="" class="m-5 bg-danger p-5 rounded-4">
+
+       <div>
+         <label for="fullname" class="form-label">Full Name</label>
+        <input type="text" class="form-control" placeholder="Enter your full name" id="fullname">
+       </div>
+
+       <div mt-5>
+         <label for="email" class="form-label">Enter your Email</label>
+        <input type="email" class="form-control" placeholder="Enter your email adress" id="email">
+       </div>
+
+       <div mt-5>
+         <label for="reason" class="form-label">Reason</label>
+       <textarea name="" id="" class="form-control" rows="5"></textarea>
+       </div>
+
+       <button type="submit" class="mt-4 btn btn-primary">Submit</button>
+
+
+    </form>
+
    
 
 
